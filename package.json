@@ -1,0 +1,13 @@
+{
+  "name": "rice-harvester-fullstack",
+  "version": "1.0.0",
+  "description": "ระบบจองรถเกี่ยวข้าวออนไลน์ Full-Stack (Node.js Backend + React Frontend)",
+  "private": true,
+  "scripts": {
+    "dev": "start \"BACKEND\" cmd /k \"cd backend && node index.js\" && cd frontend && npm run dev",
+    "backend": "cd backend && node index.js",
+    "frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build"
+  }
+}

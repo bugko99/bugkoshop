@@ -1,0 +1,14 @@
+{
+  "name": "rice-harvester-backend",
+  "version": "1.0.0",
+  "description": "Express REST API Backend with SQLite Database for Rice Harvester System",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
